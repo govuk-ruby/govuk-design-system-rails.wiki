@@ -43,11 +43,11 @@ https://github.com/hmcts/frontend
 
 All [components from `alphagov/govuk-frontend`](https://github.com/alphagov/govuk-frontend/tree/main/src/govuk/components).
 
-* Character count
-* Footer
-* Pagination
-* Panel
-* Table
+* Character count ([#70](https://github.com/govuk-ruby/govuk-design-system-rails/issues/70))
+* Footer ([#71](https://github.com/govuk-ruby/govuk-design-system-rails/issues/71))
+* Pagination ([#72](https://github.com/govuk-ruby/govuk-design-system-rails/issues/72))
+* Panel ([#73](https://github.com/govuk-ruby/govuk-design-system-rails/issues/73))
+* Table ([#74](https://github.com/govuk-ruby/govuk-design-system-rails/issues/74))
 
 At time of writing. Please check for new components from time to time.
 
