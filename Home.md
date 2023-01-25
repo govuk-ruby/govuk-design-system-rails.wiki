@@ -1,4 +1,4 @@
-We welcome contributions from the community and aim to fulfil the [Design System team's criteria for developing a community resource or tool](https://design-system.service.gov.uk/community/contribution-criteria/#developing-a-community-resource-or-tool). Please create Pull Requests or Wiki pages with these aims in mind, for example, to add support for more components, or improve our documentaion.
+We welcome contributions from the community and aim to fulfil the [Design System team's criteria for developing a community resource or tool](https://design-system.service.gov.uk/community/contribution-criteria/#developing-a-community-resource-or-tool). There is [a project to track progress towards this goal](https://github.com/orgs/govuk-ruby/projects/2). Please create Pull Requests or Wiki pages with these aims in mind, for example, to [add support for more components](https://github.com/govuk-ruby/govuk-design-system-rails/wiki/Components#planned), or improve our documentaion.
 
 ## Disclaimer
 
